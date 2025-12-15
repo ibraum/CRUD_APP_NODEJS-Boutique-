@@ -1,0 +1,35 @@
+@import './base.css';
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+  font-weight: normal;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: rgb(0, 123, 255);
+  transition: 0.4s;
+  /* padding: 3px; */
+}
+
+.router-link-active, .router-link-exact-active {
+  background-color: rgba(0, 123, 255, 0.216);
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: rgba(0, 123, 255, 0.2);
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    display: flex;
+  }
+
+  #app {
+    display: flex;
+  }
+}
